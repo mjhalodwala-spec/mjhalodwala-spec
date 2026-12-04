@@ -6,6 +6,7 @@ I bring 17+ years of property and casualty insurance operations experience, incl
 
 ## Featured work
 
+- **[UniOps — commerce operations platform](https://github.com/mjhalodwala-spec/UniOps-Portfolio)** — My flagship personal full-stack software project: a private-source JavaScript and Node.js platform spanning commerce workflows, inventory, fulfillment, finance, workforce, and platform operations. The public case study shares product scope and engineering evidence while keeping the application source private.
 - **[LaunchOps — Project Readiness Tracker](https://github.com/mjhalodwala-spec/ibm-full-stack-software-developer)** — A locally runnable full-stack app with a Django REST API, React client, SQLite, and Docker Compose. The repository documents its scope as a learning artifact, not a production service.
 - **[AI Engineering portfolio](https://github.com/mjhalodwala-spec/ibm-ai-engineering)** — Supervised learning baselines, comparable PyTorch and TensorFlow/Keras CNN workflows, and a geospatial image-classification plan.
 - **[Data Science portfolio](https://github.com/mjhalodwala-spec/ibm-data-science)** — Public-data projects spanning exploratory analysis, machine learning, SQL, and decision-oriented visualization.
